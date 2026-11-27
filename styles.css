@@ -1292,23 +1292,6 @@ a.book-btn {
   transform: none;
 }
 
-.hero .hero-book {
-  position: relative;
-  z-index: 2;
-}
-
-.hero .book-btn {
-  background: #ffffff;
-  border-color: #ffffff;
-  color: var(--fuchsia);
-}
-
-.hero .book-btn:hover {
-  background: var(--main-color-dark);
-  border-color: var(--main-color-dark);
-  color: #ffffff;
-}
-
 .about-actions {
   display: flex;
   flex-wrap: wrap;
