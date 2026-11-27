@@ -1268,6 +1268,90 @@ footer a:hover {
   margin: 52px auto 0;
 }
 
+a.book-btn {
+  width: auto;
+  padding: 12px 26px;
+  white-space: nowrap;
+}
+
+.navbar .book-btn {
+  align-self: center;
+  margin: 8px 16px;
+  padding: 8px 16px;
+  font-size: 15px;
+  background: var(--fuchsia);
+  border-color: var(--fuchsia);
+  color: #ffffff;
+  box-shadow: none;
+}
+
+.navbar .book-btn:hover {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: var(--fuchsia);
+  transform: none;
+}
+
+.hero .hero-book {
+  position: relative;
+  z-index: 2;
+}
+
+.hero .book-btn {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: var(--fuchsia);
+}
+
+.hero .book-btn:hover {
+  background: var(--main-color-dark);
+  border-color: var(--main-color-dark);
+  color: #ffffff;
+}
+
+.about-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 52px;
+}
+
+.about-actions .about-contact-btn,
+.about-actions .book-btn {
+  margin: 0;
+}
+
+.undraw-container > .book-row {
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+  margin: 12px 0 0;
+  padding: 12px 0 0;
+  width: 100%;
+  max-width: none;
+  grid-column: 1 / -1;
+  flex: 1 1 100%;
+}
+
+.undraw-container > .book-row:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.contact-booking {
+  margin: 50px 0 8px;
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.55;
+}
+
+.contact-booking a {
+  color: var(--fuchsia);
+  text-underline-offset: 3px;
+}
+
 @media (min-width: 768px) {
   .about h2 {
     font-size: 36px;
@@ -1326,6 +1410,13 @@ footer a:hover {
     max-width: 260px;
     height: 100%;
     margin: 0;
+  }
+
+  .training-benefits > .book-row {
+    display: block;
+    max-width: none;
+    height: auto;
+    grid-column: 1 / -1;
   }
 }
 
@@ -1441,7 +1532,8 @@ footer a {
   }
 
   .contact-details,
-  .contact-details h3 {
+  .contact-details h3,
+  .contact-details .contact-booking {
     text-align: left;
   }
 
